@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**priyankakeswar/priyankakeswar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/blueprint.svg" width="100%" alt="Priyanka Keswar — Learning. Building. Evolving." />
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/CONNECT-LINKEDIN-23466B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanka-keswar/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## 01 // About me
+
+Hi, I'm Priyanka Keswar. Welcome to my GitHub — a space for projects, experiments and continuous learning.
+
+## 02 // Project index
+
+An automatically refreshed index of my public repositories.
+
+<!-- PROJECTS:START -->
+
+New projects will appear here automatically.
+
+<!-- PROJECTS:END -->
+
+[Browse repositories](https://github.com/priyankakeswar?tab=repositories)
+
+## 03 // Connect
+
+Let's connect on [LinkedIn](https://www.linkedin.com/in/priyanka-keswar/).
+
+---
+
+<div align="center">
+
+`DISCOVER` / `DEVELOP` / `IMPROVE`
+
+</div>
